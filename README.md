@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Hemanth 👋
 
-<!--
-**pentakotahemanth08-ux/pentakotahemanth08-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech student at **VIT Bhopal** | Aspiring software developer
 
-Here are some ideas to get you started:
+## 🔭 What I'm working on
+- Automated task-generation pipeline for the Innodata AI Hackathon
+- Building one new project every 1-2 weeks alongside college
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+C++ · Python · Linux · Git and GitHub
+
+## 📌 Featured projects
+- [Coding Task Factory](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME) – automated task-generation pipeline for the Innodata AI Hackathon
+- More projects coming soon
+
+## 📫 Contact
+pentakotahemanth08@gmail.com
